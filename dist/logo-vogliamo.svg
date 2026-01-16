@@ -1,0 +1,90 @@
+<svg width="260" height="260" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Logo Vogliamo Coffee Shop</title>
+  <desc id="desc">Emblème rond avec tasse de café et texte Vogliamo Coffee Shop</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D9A656" />
+      <stop offset="100%" stop-color="#BF7D33" />
+    </linearGradient>
+  </defs>
+  <!-- Fond papier doré -->
+  <rect width="260" height="260" fill="url(#bg)" />
+
+  <!-- Double cercle café -->
+  <circle cx="130" cy="130" r="96" fill="none" stroke="#3B2A1A" stroke-width="7" />
+  <circle cx="130" cy="130" r="78" fill="none" stroke="#3B2A1A" stroke-width="5" />
+
+  <!-- Assiette de la tasse -->
+  <ellipse cx="130" cy="154" rx="50" ry="18" fill="none" stroke="#3B2A1A" stroke-width="6" />
+
+  <!-- Corps de la tasse rempli -->
+  <path
+    d="M100 140c0 20 11 32 30 32s30-12 30-32v-32H100z"
+    fill="#3B2A1A"
+  />
+
+  <!-- Anse de la tasse -->
+  <path
+    d="M160 118c11 0 18 7 18 16 0 9-7 16-18 16"
+    fill="none"
+    stroke="#3B2A1A"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+
+  <!-- Lettre V plus visible (trait plus épais couleur fond) -->
+  <path
+    d="M118 112l12 32 12-32"
+    fill="none"
+    stroke="#D9A656"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Vapeur du café -->
+  <path
+    d="M122 100c0-8 8-10 8-18 0-4-2-7-4-9"
+    fill="none"
+    stroke="#3B2A1A"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M138 100c0-7 7-9 7-16 0-4-2-7-3-9"
+    fill="none"
+    stroke="#3B2A1A"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <!-- Grains de café -->
+  <ellipse cx="78" cy="130" rx="6" ry="10" fill="none" stroke="#3B2A1A" stroke-width="3" />
+  <path d="M74 130c2-3 4-4 8-5" fill="none" stroke="#3B2A1A" stroke-width="2" />
+  <ellipse cx="182" cy="130" rx="6" ry="10" fill="none" stroke="#3B2A1A" stroke-width="3" />
+  <path d="M178 130c2-3 4-4 8-5" fill="none" stroke="#3B2A1A" stroke-width="2" />
+
+  <!-- Texte circulaire -->
+  <text
+    x="130"
+    y="80"
+    text-anchor="middle"
+    font-family="'Playfair Display', serif"
+    font-size="17"
+    letter-spacing="4"
+    fill="#3B2A1A"
+  >
+    VOGLIAMO
+  </text>
+  <text
+    x="130"
+    y="190"
+    text-anchor="middle"
+    font-family="'Playfair Display', serif"
+    font-size="14"
+    letter-spacing="5"
+    fill="#3B2A1A"
+  >
+    COFFEE SHOP
+  </text>
+</svg>
